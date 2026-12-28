@@ -32,6 +32,16 @@ ebook-collab-llm/
 │   └── activity-1.html  # Première activité (leçon 1.1.2 : décision + biais)
 ├── 05_artifacts.md      # Utilisation des artefacts : Notion, GitHub, sorties créatives
 ├── 06_conclusion.md     # Conclusion : bilan et perspectives
+├── 07_audit-etat.md     # Audit de l'état du projet XenoMind
+├── 08_public-cible.md   # Analyse du public cible
+├── 09_usages-reels.md   # Usages réels et problèmes du marché
+├── 10_concurrents.md    # Produits concurrents et alternatives
+├── 11_format-utilisation.md # Évaluation des formats pédagogiques
+├── 12_commercialisation.md  # Étude de commercialisation (Étape 6)
+├── 13_artefacts-populaires.md # Artefacts populaires par segment cible
+├── 14_gestion-projet-llm-pilote.md # Gestion de projet LLM-piloté
+├── 15_perspective-automatisation.md # Perspectives vers l'automatisation
+├── 16_insertion-videos.md # Réflexion sur l'insertion de vidéos
 └── README.md            # Présentation de l'ebook (cet fichier)
 ```
 
@@ -44,6 +54,16 @@ ebook-collab-llm/
 - ✅ **04_activities/activity-1.html** — Première activité HTML interactive créée
 - ✅ **05_artifacts.md** — Détail des artefacts, stockage Notion↔GitHub, gabarits créés
 - ✅ **06_conclusion.md** — Conclusion et perspectives créée
+- ✅ **07_audit-etat.md** — Audit de l'état du projet créé
+- ✅ **08_public-cible.md** — Analyse du public cible créée
+- ✅ **09_usages-reels.md** — Usages réels et problèmes du marché créée
+- ✅ **10_concurrents.md** — Analyse concurrents créée
+- ✅ **11_format-utilisation.md** — Évaluation des formats créée
+- ✅ **12_commercialisation.md** — Étude de commercialisation créée
+- ✅ **13_artefacts-populaires.md** — Artefacts populaires par segment créée
+- ✅ **14_gestion-projet-llm-pilote.md** — Gestion de projet LLM-piloté créée
+- ✅ **15_perspective-automatisation.md** — Perspectives d'automatisation créée
+- ✅ **16_insertion-videos.md** — Réflexion insertion vidéos créée
 - ✅ **README.md** — Présentation mise à jour
 - ⏳ **Version V1** — Objectif : 18 janvier 2027
 
