@@ -182,3 +182,103 @@
 - Fichier ebook.md (markdown, version alternative)
 - Guide de publication (Notion)
 - Bilan de la version
+
+---
+
+## Leçons prototype : Structure et contenu
+
+### Leçon 1.1.2 : Décider un ou plusieurs — bias : automation / ancrage de marque
+
+**Contexte et objectif :** Cette leçon introduit le premier biais cognitif du moteur pédagogique : l'automatisation bias et l'ancrage de marque. L'objectif est d'aider l'apprenant à reconnaître ces biais lorsqu'il doit prendre une décision impliquant des assistants IA, et à appliquer un geste anti-biais concret.
+
+**Biais ciblés :**
+1. **Automation bias** : Tendance à accorder trop de confiance aux décisions ou recommandations des systèmes automatisés, même lorsqu'elles sont erronées.
+2. **Anchoring bias** : Inclinaison à se baser excessivement sur la première information reçue (l'ancrage) lors de décisions ultérieures.
+
+**Geste anti-biais obligatoire :**
+- **Avant de prendre une décision**, effectuer une "pause d'ancrage" : lister explicitement les trois options alternatives non présentées en premier, et documenter les raisons pour lesquelles chaque option pourrait être sous-optimale.
+- **Après avoir pris une décision**, réévaluer en inversant l'ordre des options et vérifier si le choix change.
+
+**Critèreobservable de réussite :**
+- L'apprenant peut expliquer, dans ses propres mots, la différence entre automation bias et anchoring bias.
+- L'apprenant a appliqué le geste anti-biais (liste des trois alternatives + justification) à une décision réelle impliquant des sorties de LLM.
+- L'apprenant a noté si son choix initial a changé après la réévaluation inverse.
+
+**Prompt structuré à utiliser (à stocker dans GitHub) :**
+
+```
+---
+title: "Prompt : Décider un ou plusieurs - bias automation/ancrage de marque"
+model: "claude-3-5-sonnet"
+date: "2026-12-28"
+version: "0.1"
+status: "tested"
+---
+
+## Rôle
+Tu es un facilitateur de prise de décision en équipe, spécialisé dans l'identification des biais cognitifs liés à l'automatisation et à la marque.
+
+## Tâche
+Aide l'équipe à décider quelles fonctionnalités développer en priorité pour notre produit X, en tenant compte des biais d'automatisation (surcharge d'options automatisées) et d'ancrage de marque (attachement prématuré à une solution).
+
+## Contraintes
+- Doit proposer au moins 3 options avec avantages/inconvénients
+- Doit identifier au moins 2 biais potentiels par option
+- Doit fournir un critère de sélection mesurable
+- Ne pas dépasser 500 mots au total
+
+## Format de sortie
+JSON avec structure :
+{
+  "options": [{"name": "..., "pros": [...], "cons": [...], "biases": [...], "criterion": "..."}],
+  "recommended": "nom de l'option",
+  "biases_warning": ["liste des biais identifiés"]
+}
+
+## Exemple de sortie
+{Voir exemple dans la section "Sorties comparées"}
+```
+
+**Activité pratique associée (HTML) :**
+- Fichier : `04_activities/activity-1.html`
+- L'utilisateur doit choisir parmi 3 options et justifier son choix en tenant compte des deux biais
+- L'activité force l'utilisateur à identifier quel biais il risque de rencontrer et à appliquer le geste anti-biais
+
+**Grille d'auto-évaluation (à remplir après l'activité) :**
+
+```markdown
+# Grille d'auto-évaluation : leçon 1.1.2
+
+| Critère | Score (0-2) | Commentaire |
+|---------|-------------|-------------|
+| Complétude | | Toutes les sous-tâches de l'activité ont-elles été réalisées ? |
+| Précision | | Les descriptions des biais sont-elles exactes ? |
+| Cohérence interne | | Le raisonnement tient-il de bout en bout ? |
+| Couverture des biais | | Les deux biais (automation + anchoring) ont-ils été abordés ? |
+| Valeur pédagogique | | Avez-vous compris la différence entre les deux biais ? |
+
+**Score total :** ___ / 10
+
+**Validation :** score ≥ 7 requis pour passer à la leçon suivante. ___ / 10 atteint [ ] Oui [ ] Non
+
+**Commentaires :** ...
+```
+
+**Prochaine leçon :** 2.1.1 - Brief réutilisable — bias : confirmation
+
+---
+
+## Leçons à venir (plan sommaire)
+
+| Numéro | Titre | Biais principal | Objectif clé |
+|--------|-------|----------------|-------------|
+| 1.1.2 | Décider un ou plusieurs | Automation / ancrage de marque | Reconnaître et contourner ces biais dans la décision |
+| 2.1.1 | Brief réutilisable | Confirmation | Structurer lesbriefs qui réduisent le biais de confirmation |
+| 3.1.1 | Fiche de contexte | Ancrage conversationnel | Documenter le contexte sans biais d'ancrage |
+| 5.2.1 | Passation sans perte | Disponibilité du contexte, triangulation | S'assurer que le contexte est transmis sans perte ni distorsion |
+| 6.1.1 | Remonter à la source | Fluence, complaisance, authority | Identifier la source réelle des informations et éviter l'autoritarisme |
+| 7.2.1 | Seul vs plusieurs | Sunk cost, récit multi-IA | Éviter le coût irrécupérable et les récits cohérents mais faux |
+
+Chaque leçon suit le même modèle : biais ciblé + geste anti-biais + prompt structuré + activité HTML + grille d'auto-évaluation.
+
+**Règle d'or :** Aucune leçon ne doit être rédigée tant que le Bloc A (cadrage final) n'est pas coché dans Notion. Cela garantit que toutes les leçons s'inscrivent dans un objectif SMART cohérent et validé par l'équipe.
