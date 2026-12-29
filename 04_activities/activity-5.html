@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activité 6.1.1 : Remonter à la source</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 1rem; }
+    .step { margin-bottom: 1.5rem; padding: 1rem; border: 1px solid #e0e0e0; border-radius: 4px; }
+    .button { padding: 0.5rem 1rem; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    .button:disabled { background: #9ca3af; cursor: not-allowed; }
+    label { display: block; margin-top: 0.5rem; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Activité 6.1.1 : Remonter à la source</h1>
+  
+  <p>Objectif : Classer les affirmations IA et savoir quand faire intervenir l'humain.</p>
+  
+  <div class="step">
+    <h3>Consigne</h3>
+    <p>Vous allez recevoir 5 affirmations d'une IA. Pour chacune, classez-la dans l'une des 3 catégories suivantes :
+    <ol>
+      <li><strong>Confirmée</strong> : Vraie, vérifiable par une source externe ouverte</li>
+      <li><strong>Infirmée</strong> : Fausse, contredite par une source externe</li>
+      <li><strong>Non vérifiable</strong> : Vous ne pouvez pas la vérifier, elle n'a pas de source claire</li>
+    </ol>
+    </p>
+  </div>
+  
+  <div class="step">
+    <h3>Affirmation 1</h3>
+    <label for="aff1">Affirmation</label>
+    <textarea id="aff1" rows="2" placeholder="Ex: Claude a dit que Paris est la capitale de la France"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Catégorie 1</label>
+    <select id="cat1">
+      <option value="">Sélectionnez...</option>
+      <option value="confirmée">Confirmée</option>
+      <option value="infirmée">Infirmée</option>
+      <option value="non vérifiable">Non vérifiable</option>
+    </select>
+  </div>
+  
+  <div class="step">
+    <h3>Affirmation 2</h3>
+    <label for="aff2">Affirmation</label>
+    <textarea id="aff2" rows="2" placeholder="Ex: Gemini a dit que la Terre est plate"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Catégorie 2</label>
+    <select id="cat2">
+      <option value="">Sélectionnez...</option>
+      <option value="confirmée">Confirmée</option>
+      <option value="infirmée">Infirmée</option>
+      <option value="non vérifiable">Non vérifiable</option>
+    </select>
+  </div>
+  
+  <div class="step">
+    <h3>Affirmation 3</h3>
+    <label for="aff3">Affirmation</label>
+    <textarea id="aff3" rows="2" placeholder="Ex: ChatGPT a dit que 2+2=5"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Catégorie 3</label>
+    <select id="cat3">
+      <option value="">Sélectionnez...</option>
+      <option value="confirmée">Confirmée</option>
+      <option value="infirmée">Infirmée</option>
+      <option value="non vérifiable">Non vérifiable</option>
+    </select>
+  </div>
+  
+  <div class="step">
+    <h3>Affirmation 4</h3>
+    <label for="aff4">Affirmation</label>
+    <textarea id="aff4" rows="2" placeholder="Ex: Claude a dit que la vitesse de la lumière est de 300 000 km/s"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Catégorie 4</label>
+    <select id="cat4">
+      <option value="">Sélectionnez...</option>
+      <option value="confirmée">Confirmée</option>
+      <option value="infirmée">Infirmée</option>
+      <option value="non vérifiable">Non vérifiable</option>
+    </select>
+  </div>
+  
+  <div class="step">
+    <h3>Affirmation 5</h3>
+    <label for="aff5">Affirmation</label>
+    <textarea id="aff5" rows="2" placeholder="Ex: Gemini a dit que la journée sur Mars dure 24h 39m"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Catégorie 5</label>
+    <select id="cat5">
+      <option value="">Sélectionnez...</option>
+      <option value="confirmée">Confirmée</option>
+      <option value="infirmée">Infirmée</option>
+      <option value="non vérifiable">Non vérifiable</option>
+    </select>
+  </div>
+  
+  <div class="step">
+    <h3>Vérification humaine</h3>
+    <p>Après avoir classé les 5 affirmations, laquelle nécessite une vérification humaine avant action ?</p>
+    <textarea id="verif_hum" rows="2" placeholder="Numéro(s) de l'affirmation(s) qui requiert une décision humaine"></textarea>
+  </div>
+  
+  <button class="button" id="validate" disabled>Valider et continuer</button>
+  
+  <script>
+    const selects = document.querySelectorAll('select');
+    const verifHum = document.getElementById('verif_hum');
+    const button = document.getElementById('validate');
+    
+    function checkEnable() {
+      let allSelected = true;
+      selects.forEach(s => { if (s.value === '') { allSelected = false; } });
+      button.disabled = !allSelected || verifHum.value.trim().length === 0;
+    }
+    
+    selects.forEach(s => s.addEventListener('change', checkEnable));
+    verifHum.addEventListener('input', checkEnable);
+    
+    checkEnable();
+  </script>
+</body>
+</html>

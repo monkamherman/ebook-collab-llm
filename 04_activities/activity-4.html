@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activité 5.2.1 : Passation sans perte</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 1rem; }
+    .step { margin-bottom: 1.5rem; padding: 1rem; border: 1px solid #e0e0e0; border-radius: 4px; }
+    .button { padding: 0.5rem 1rem; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    .button:disabled { background: #9ca3af; cursor: not-allowed; }
+    label { display: block; margin-top: 0.5rem; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Activité 5.2.1 : Passation sans perte</h1>
+  
+  <p>Objectif : Transmettre fiche, livrable, demande, décisions et questions ouvertes d'une session à l'autre.</p>
+  
+  <div class="step">
+    <h3>Consigne</h3>
+    <p>Imaginez que vous devez transmettre tout le contexte d'une session IA à un autre assistant en conversation neuve. L'objectif est que le receveur n'ait <strong>absolument rien</redis> à redemander sur ce qui a déjà été dit, décidé ou fourni.</p>
+  </div>
+  
+  <div class="step">
+    <h3>Fiche à transmettre</h3>
+    <label for="fiche">Contenu de la fiche (résumé)</label>
+    <textarea id="fiche" rows="3" placeholder="Ex: Objectif, contexte, décisions prises, questions ouvertes"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Livrable transmis</h3>
+    <label for="livrable">Livrable transmis</label>
+    <textarea id="livrable" rows="3" placeholder="Ex: Prompt structuré, grille d'évaluation"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Décisions validées</h3>
+    <label for="decouvert2">Décisions validées</label>
+    <textarea id="decouvert2" rows="3" placeholder="Ex: Objectif SMART validé, score grille ≥ 9"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Questions ouvertes</h3>
+    <label for="ouvertes2">Questions ouvertes</label>
+    <textarea id="ouvertes2" rows="3" placeholder="Ex: Quel modèle pour la prochaine leçon ? Quelle structure pour V2 ?"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Éléments intangibles</h3>
+    <label for="intangibles">Éléments intangibles (ambiance, préférences)</label>
+    <textarea id="intangibles" rows="3" placeholder="Ex: Le préférait plus détaillé, a aimé le style conversationnel de Claude"></textarea>
+  </div>
+  
+  <button class="button" id="validate" disabled>Valider et continuer</button>
+  
+  <script>
+    const fiche = document.getElementById('fiche');
+    const livrable = document.getElementById('livrable');
+    const découvert2 = document.getElementById('decouvert2');
+    constouvertes2 = document.getElementById('ouvertes2');
+    constintangibles = document.getElementById('intangibles');
+    const button = document.getElementById('validate');
+    
+    const fields = [fiche, livrable, découvert2,ouvertes2,intangibles];
+    
+    function checkEnable() {
+      const allFilled = fields.every(f => f.value.trim().length > 0);
+      button.disabled = !allFilled;
+    }
+    
+    fields.forEach(f => f.addEventListener('input', checkEnable));
+    checkEnable();
+  </script>
+</body>
+</html>

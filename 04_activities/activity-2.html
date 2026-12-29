@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activité 2.1.1 : Brief réutilisable</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 1rem; }
+    .step { margin-bottom: 1.5rem; padding: 1rem; border: 1px solid #e0e0e0; border-radius: 4px; }
+    .button { padding: 0.5rem 1rem; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    .button:disabled { background: #9ca3af; cursor: not-allowed; }
+    .option { margin-top: 0.5rem; padding: 0.5rem; background: #f3f4f6; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Activité 2.1.1 : Brief réutilisable</h1>
+  
+  <p>Objectif : Rédiger un brief indépendant de la conversation que n'importe quel assistant peut reprendre.</p>
+  
+  <div class="step">
+    <h3>Objectif du brief</h3>
+    <p>Un bon brief doit permettre à un nouvel assistant de comprendre :
+    <ul>
+      <li>L'objectif de la tâche</li>
+      <li>Le contexte du projet</li>
+      <li>Les entrées nécessaires</li>
+      <li>Les contraintes à respecter</li>
+      <li>Le format de sortie attendu</li>
+      <li>Le critère de réussite</li>
+    </ul>
+    </p>
+  </div>
+  
+  <div class="step">
+    <h3>Rédiger votre brief</h3>
+    <label for="objective">Objectif</label>
+    <textarea id="objective" rows="2" placeholder="Ex: Rédiger un article de blog pour des entrepreneurs sur l'utilisation de plusieurs IA"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Contexte</h3>
+    <textarea id="context" rows="3" placeholder="Contexte du projet, public cible, état actuel, etc."></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Entrées</h3>
+    <textarea id="entrées" rows="3" placeholder="Prompts précédents, documents de référence, données à fournir"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Contraintes</h3>
+    <textarea id="contraintes" rows="3" placeholder="Format, longueur, style, ton à éviter"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Format de sortie</h3>
+    <textarea id="sortie" rows="2" placeholder="Ex: Markdown avec frontmatter, JSON structuré, HTML"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Critère de réussite</h3>
+    <textarea id="succes" rows="2" placeholder="Ex: Brief validé par un deuxième assistant en conversation neuve"></textarea>
+  </div>
+  
+  <button class="button" id="validate" disabled>Valider et continuer</button>
+  
+  <script>
+    const objective = document.getElementById('objective');
+    const context = document.getElementById('context');
+    const entrées = document.getElementById('entrées');
+    const contraintes = document.getElementById('contraintes');
+    const sortie = document.getElementById('sortie');
+    const succes = document.getElementById('succès');
+    const button = document.getElementById('validate');
+    
+    const fields = [objective, context, entrées, contraintes, sortie, succes];
+    
+    function checkEnable() {
+      const allFilled = fields.every(f => f.value.trim().length > 0);
+      button.disabled = !allFilled;
+    }
+    
+    fields.forEach(f => f.addEventListener('input', checkEnable));
+    
+    // Initialize: enable only if all fields already have content
+    checkEnable();
+  </script>
+</body>
+</html>

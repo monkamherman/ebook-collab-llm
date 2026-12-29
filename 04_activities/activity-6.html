@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activité 7.2.1 : Seul ou à plusieurs</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 1rem; }
+    .step { margin-bottom: 1.5rem; padding: 1rem; border: 1px solid #e0e0e0; border-radius: 4px; }
+    .button { padding: 0.5rem 1rem; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    .button:disabled { background: #9ca3af; cursor: not-allowed; }
+    label { display: block; margin-top: 0.5rem; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Activité 7.2.1 : Seul ou à plusieurs</h1>
+  
+  <p>Objectif : Comparer travailler avec un seul assistant IA versus plusieurs, et mesurer le rapport coût/bénéfice.</p>
+  
+  <div class="step">
+    <h3>Consigne</h3>
+    <p>Rappel du dilemme : travailler avec un seul assistant (plus simple, mais on perd les forces complémentaires) ou avec plusieurs (plus riche, mais coordination plus coûteuse). Pour votre projet actuel, notez votre verdict.</p>
+  </div>
+  
+  <div class="step">
+    <h3>Votre situation actuelle</h3>
+    <label for="situation">Utilisez-vous déjà plusieurs assistants IA ?</label>
+    <select id="situation">
+      <option value="">Sélectionnez...</option>
+      <option value="un seul">Un seul assistant (ChatGPT / Claude / Gemini)</option>
+      <option value="plusieurs">Plusieurs assistants (combinés)</option>
+      <option value="aucun">Aucun, je débute</option>
+    </select>
+  </div>
+  
+  <div class="step">
+    <h3>Si plusieurs : quel combo</h3>
+    <label for="combo">Quelle combinaison utilisez-vous ?</label>
+    <textarea id="combo" rows="2" placeholder="Ex: Claude + ChatGPT, ou Claude + Gemini"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Comparaison coûts avantages</h3>
+    <label for="couts">Côtés (temps passé, abonnements payants)</label>
+    <textarea id="couts" rows="2" placeholder="Ex: 3 abonnements payants à 30$ chacun / 2h/jour en moyenne"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Comparaison résultats</h3>
+    <label for="resultats">Résultats (qualité, rapidité, variété)</label>
+    <textarea id="resultats" rows="2" placeholder="Ex: Plus de pistes d'idées, mais 30% de temps en plus de coordination"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Verdict personnel</h3>
+    <label for="verdict">Pour ce type de tâche, quelle formule préférez-vous ?</label>
+    <select id="verdict">
+      <option value="">Sélectionnez...</option>
+      <option value="un seul">Un seul assistant suffit</option>
+      <option value="plusieurs">Plusieurs valent le coût</option>
+      <option value="mixte">Différent selon les tâches</option>
+    </select>
+  </div>
+  
+  <button class="button" id="validate" disabled>Valider et continuer</button>
+  
+  <script>
+    const situation = document.getElementById('situation');
+    const verdict = document.getElementById('verdict');
+    const button = document.getElementById('validate');
+    
+    function checkEnable() {
+      button.disabled = situation.value === '' || verdict.value === '';
+    }
+    
+    situation.addEventListener('change', checkEnable);
+    verdict.addEventListener('change', checkEnable);
+    
+    checkEnable();
+  </script>
+</body>
+</html>

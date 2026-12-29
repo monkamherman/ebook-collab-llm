@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activité 3.1.1 : Fiche de contexte</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 1rem; }
+    .step { margin-bottom: 1.5rem; padding: 1rem; border: 1px solid #e0e0e0; border-radius: 4px; }
+    .button { padding: 0.5rem 1rem; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    .button:disabled { background: #9ca3af; cursor: not-allowed; }
+    label { display: block; margin-top: 0.5rem; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Activité 3.1.1 : Fiche de contexte</h1>
+  
+  <p>Objectif : Rendre le projet compréhensible en une page à un assistant neuf.</p>
+  
+  <div class="step">
+    <h3>But de la fiche</h3>
+    <p>Cette fiche doit permettre à un nouvel assistant de comprendre :
+    <ul>
+      <li>Le but du projet</li>
+      <li>Le public cible</li>
+      <li>L'état actuel (avancé, tâches en cours, décisions prises)</li>
+      <li>Les contraintes et décisions validées</li>
+      <li>Les questions ouvertes</li>
+      <li>Ce qui NE doit pas être partagé (données sensibles)</li>
+    </ul>
+    </p>
+  </div>
+  
+  <div class="step">
+    <h3>But du projet</h3>
+    <label for="but">But</label>
+    <textarea id="but" rows="3" placeholder="Ex: Créer un ebook collaboratif sur l'utilisation de plusieurs LLM"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Public cible</h3>
+    <label for="public">Public cible</label>
+    <textarea id="public" rows="2" placeholder="Ex: Créateurs de contenu, freelances, consultants"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>État actuel</h3>
+    <label for="etat">État actuel</label>
+    <textarea id="etat" rows="3" placeholder="Ex: 2 leçons terminées, 4 en cours, objectifs SMART définis"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Décisions validées</h3>
+    <label for="decouvert">Décisions validées</label>
+    <textarea id="decouvert" rows="3" placeholder="Ex: Objectif SMART validé, grille d'évaluation ≥ 9/12"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Questions ouvertes</h3>
+    <label for="ouvertes">Questions ouvertes</label>
+    <textarea id="ouvertes" rows="3" placeholder="Ex: Quel modèle choisir pour la leçon 4 ? Quelle structure pour la V2 ?"></textarea>
+  </div>
+  
+  <div class="step">
+    <h3>Données à ne pas partager</h3>
+    <label for="sensibles">Données sensibles</label>
+    <textarea id="sensibles" rows="2" placeholder="Ex: Identifiants clients, secrets commerciaux, données personnelles"></textarea>
+  </div>
+  
+  <button class="button" id="validate" disabled>Valider et continuer</button>
+  
+  <script>
+    const but = document.getElementById('but');
+    const publicTarget = document.getElementById('public');
+    const etat = document.getElementById('etat');
+    const découvert = document.getElementById('decouvert');
+    constouvertes = document.getElementById('ouvertes');
+    constsensibles = document.getElementById('sensibles');
+    const button = document.getElementById('validate');
+    
+    const fields = [but, publicTarget, etat, découvert,ouvertes,sensibles];
+    
+    function checkEnable() {
+      const allFilled = fields.every(f => f.value.trim().length > 0);
+      button.disabled = !allFilled;
+    }
+    
+    fields.forEach(f => f.addEventListener('input', checkEnable));
+    checkEnable();
+  </script>
+</body>
+</html>
