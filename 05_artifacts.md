@@ -104,7 +104,7 @@ Création ──► GitHub (markdown/code) ──► Export ──► Notion (r�
 
 6. **Validation** :
    - Grille 0-2 sur 6 critères → score ≥ 9 requis
-   - Zéro éliminatoire validé par humain
+   - Aucun zéro éliminatoire validé par humain
    - Si OK → statut Notion = "validé", si non → itération
 
 ## Gabarits d'artéfact

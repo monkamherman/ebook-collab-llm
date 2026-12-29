@@ -72,7 +72,7 @@ ebook-collab-llm/
 1. **Cadrage initial** (Séance 1) : Objectif SMART, critères, structure, rôles
 2. **Production de leçons** : Prompts structurés, répartition des modèles, génération, gestes anti-biais, validation rapide
 3. **Création d'activités HTML** : Scénario, code HTML, test, documentation
-4. **Validation et itération** : Grille 0-2 sur 6 critères, score ≥ 9 requis, zéro éliminatoire humain
+4. **Validation et itération** : Grille 0-2 sur 6 critères, score ≥ 9 requis, aucun zéro éliminatoire
 5. **Export et publication** : Génération ebook HTML+Markdown, déploiement, bilan
 
 ### Première leçon : 1.1.2 — Décider un ou plusieurs

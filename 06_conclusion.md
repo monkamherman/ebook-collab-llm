@@ -23,7 +23,7 @@ Les deux doivent être tenus à jour, avec des liens croisés explicites. Perdre
 Les activités HTML interactives ne sont pas des "ajouts" — elles sont le cœur d'apprentissage. C'est en faisant (construire un prompt, évaluer des sorties, tester une activité) que les concepts prennent sens. La règle "pas de leçon tant que le Bloc A n'est pas coché" applique ce principe à toute la production.
 
 ### 6. L'évaluation doit être intégrée, pas ajoutée après
-La grille 0-2 sur 6 critères, avec un score ≥ 9 requis et zéro éliminatoire en vérification humaine, montre qu'on peut évaluer la qualité de manière structurée dès la production, pas comme une étape finale optionnelle.
+La grille 0-2 sur 6 critères, avec un score ≥ 9 requis et aucun zéro éliminatoire en vérification humaine, montre qu'on peut évaluer la qualité de manière structurée dès la production, pas comme une étape finale optionnelle.
 
 ## Bilan de la version actuelle
 

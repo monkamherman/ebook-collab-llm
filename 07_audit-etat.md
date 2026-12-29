@@ -81,7 +81,7 @@
 - Format ebook interactif (HTML + Markdown)
 - Stockage double : Notion (mémoire) + GitHub (versioning)
 - Grille d'évaluation 0-2 sur 6 critères, score ≥ 9 requis
-- Zéro éliminatoire en vérification humaine
+- Aucun zéro éliminatoire en vérification humaine
 
 ## 1.3 Propositions encore ouvertes
 - Promesse commerciale finale (non "figée" — alignée sur les 6 leçons réelles mais pas écrite définitif)

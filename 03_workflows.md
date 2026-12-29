@@ -136,7 +136,7 @@
    - Couverture des biais
    - Valeur pédagogique
 2. **Score minimum :** ≥ 9 sur 12 (réussite)
-3. **Zéro éliminatoire** : vérification humaine sur certains points critiques
+3. **Aucun zéro éliminatoire** : vérification humaine sur certains points critiques
 4. **Retours** : commentaires détaillés, demandes de révision
 5. **Itération** : révision, nouvelles activités, ajustements de prompts
 6. **Validation finale** : validation humaine complète, approbation pour export

@@ -31,7 +31,7 @@ Pour chacun, certains artefacts sont plus populaires et plus utiles que d'autres
 | **Contrat de travail IA (SLA interne)** | Justifier les heures facturées, prouver la méthode au client | Document partagé dans Notion, versionné dans GitHub | Récupère les résultats des grilles d'évaluation comme preuve de qualité |
 | **Fiche de projet client** | Cadrage rapide, suivi d'avancement | Page Notion (statut, priorité, date) + prompt GitHub associé | Le prompt structuré du projet est généré depuis la fiche Notion |
 | **Feuille de temps IA** | Traçabilité des heures passées par modèle (facturation) | Tableau Notion + export CSV GitHub | Alimenté par les logs de session, relié aux factures émises |
-| **Grille de vérification livrable** | Zéro éliminatoire avant envoi au client | Grille 0-2 sur 6 critères, version freelance | Stockée dans Notion, liée au livrable GitHub |
+| **Grille de vérification livrable** | Aucun zéro éliminatoire avant envoi au client | Grille 0-2 sur 6 critères, version freelance | Stockée dans Notion, liée au livrable GitHub |
 | **Template de rapport de séance** | Ce qui a été fait, décisions, prochaines étapes | Markdown + frontmatter, généré par prompt IA | Archiver dans GitHub, résumé dans Notion |
 
 ### 3. Utilisateurs multi-IA quotidiens

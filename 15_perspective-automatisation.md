@@ -77,7 +77,7 @@ L'automatisation ne doit pas remplacer le jugement humain. Ces étapes doivent r
 |-------|----------------------|
 | Définition de l'objectif SMART | L'IA ne peut pas décider ce qui est important pour le projet |
 | Validation finale (score ≥ 9/12) | L'évaluation de la qualité nécessite un jugement humain |
-| Zéro éliminatoire (vérification humaine) | La preuve de la plausibilité vs preuve reste une responsabilité humaine |
+| Aucun zéro éliminatoire (vérification humaine) | La preuve de la plausibilité vs preuve reste une responsabilité humaine |
 | Choix des biais à cibler | Le choix dépend du contexte métier, pas de l'IA |
 | Publication commerciale | La décision de prix, de plateforme, de communication reste humaine |
 
@@ -107,7 +107,7 @@ L'automatisation ne doit pas remplacer le jugement humain. Ces étapes doivent r
                             ↓
 ┌─────────────────────────────────────────────────────────────┐
 │              VALIDATION HUMAINE (human-in-the-loop)         │
-│  Grille 0-2 sur 6 critères, score ≥ 9, zéro éliminatoire    │
+│  Grille 0-2 sur 6 critères, score ≥ 9, aucun zéro éliminatoire    │
 └─────────────────────────────────────────────────────────────┘
 ```
 

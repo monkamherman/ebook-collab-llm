@@ -44,7 +44,7 @@ Les assistants génèrent le contenu selon les prompts structurés. Plusieurs mo
 
 ### Phase 3 : Validation et itération
 
-La grille d'évaluation 0-2 sur 6 critères est appliquée. Score ≥ 9 requis. Zéro éliminatoire en vérification humaine.
+La grille d'évaluation 0-2 sur 6 critères est appliquée. Score ≥ 9 requis. Aucun zéro éliminatoire en vérification humaine.
 
 **Si score < 9 :**
 - Le prompt est ajusté (nouvelle version dans GitHub)
@@ -186,7 +186,7 @@ Tu es un rédacteur spécialisé en contenu pour entrepreneurs numériques.
 - [ ] Prompt testé avec au moins deux modèles (si tâche critique)
 - [ ] Sortie évaluée avec grille 0-2 sur 6 critères
 - [ ] Score ≥ 9 atteint
-- [ ] Vérification humaine (zéro éliminatoire) validée
+- [ ] Vérification humaine (aucun zéro éliminatoire) validée
 - [ ] Statut Notion mis à jour = "validé"
 - [ ] Lien GitHub ajouté à la page Notion
 - [ ] Activité HTML créée (si applicable)
